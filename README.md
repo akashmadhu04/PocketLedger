@@ -3,7 +3,7 @@
 Calm, local-first, zero-login Android Expense Manager (`com.pocketledger.app`) built with **Kotlin, Jetpack Compose, Material 3, Room (SQLite), DataStore, WorkManager, and BiometricPrompt** — **zero `INTERNET` permission**.
 
 ## Direct APK Download (v1.1.0)
-- **Download:** [PocketLedger-v1.1.0.apk](https://github.com/akashmadhu04/PocketLedger/releases/download/v1.1.0/PocketLedger-v1.1.0.apk) (`2.9 MB`, Android 8.0+ / API 26–34)
+- **Download:** [PocketLedger-v1.1.0.apk](https://raw.githubusercontent.com/akashmadhu04/PocketLedger/main/releases/PocketLedger-v1.1.0.apk) (`2.9 MB`, Android 8.0+ / API 26–34)
 - **Package:** `com.pocketledger.app` • **Version:** `1.1.0` (`versionCode 110`)
 - **SHA-256:** `dcecdbe98b15480ecb3ea9d0a94e3b4c39fdc7dc09a02dfae2ee3a99b88daeec`
 
