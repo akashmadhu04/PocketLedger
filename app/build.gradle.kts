@@ -6,14 +6,14 @@ plugins {
 
 android {
     namespace = "com.pocketledger.app"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.pocketledger.app"
         minSdk = 26
-        targetSdk = 34
-        versionCode = 110
-        versionName = "1.1.0"
+        targetSdk = 35
+        versionCode = 111
+        versionName = "1.1.1"
 
         vectorDrawables {
             useSupportLibrary = true

@@ -29,7 +29,6 @@
         <activity
             android:name=".CrashReportActivity"
             android:exported="false"
-            android:process=":crash"
             android:theme="@android:style/Theme.Material.NoActionBar" />
 
         <!-- Notification "Mark Paid" quick action -->
